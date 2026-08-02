@@ -115,7 +115,7 @@ function App() {
                       <th>Email</th>
                       <th>Niveau</th>
                       <th>Q9</th>
-                      <th>Expérience</th>
+                      <th>Combien / Précision</th>
                       <th>Q10</th>
                       <th>Q11</th>
                       <th>Précision Q11</th>

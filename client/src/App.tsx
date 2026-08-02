@@ -168,10 +168,11 @@ function App() {
 
           {form.hasDissectionCourse === "Oui" && (
             <label className="field">
-              <span>Si oui, indiquez brièvement votre expérience (os, région, durée, etc.)</span>
-              <textarea
+              <span>Si oui, combien ? (précisez)</span>
+              <input
                 required
-                rows={3}
+                type="text"
+                placeholder="Indiquez le nombre ou votre expérience..."
                 value={form.dissectionExperience}
                 onChange={(e) => update("dissectionExperience", e.target.value)}
               />
