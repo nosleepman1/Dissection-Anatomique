@@ -9,6 +9,7 @@ const responseSchema = new Schema<SurveyResponseDoc>({
   fullName: { type: String, required: true, trim: true },
   firstName: { type: String, required: true, trim: true },
   birthDate: { type: String, required: true },
+  birthPlace: { type: String, required: true, trim: true },
   nationality: { type: String, required: true, trim: true },
   address: { type: String, required: true, trim: true },
   phone: { type: String, required: true, trim: true },

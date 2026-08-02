@@ -104,10 +104,11 @@ function App() {
                 <table>
                   <thead>
                     <tr>
-                      <th>Date</th>
+                      <th>Date envoi</th>
                       <th>Nom</th>
                       <th>Prénom</th>
-                      <th>Naissance</th>
+                      <th>Date de naissance</th>
+                      <th>Lieu de naissance</th>
                       <th>Nationalité</th>
                       <th>Adresse</th>
                       <th>Téléphone</th>
@@ -127,6 +128,7 @@ function App() {
                         <td>{r.fullName}</td>
                         <td>{r.firstName}</td>
                         <td>{r.birthDate}</td>
+                        <td>{r.birthPlace}</td>
                         <td>{r.nationality}</td>
                         <td>{r.address}</td>
                         <td>{r.phone}</td>
