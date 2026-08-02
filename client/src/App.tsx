@@ -235,10 +235,11 @@ function App() {
 
           {form.safetyAgreement === "Autre" && (
             <label className="field">
-              <span>Précisez</span>
+              <span>Autre, précisez :</span>
               <textarea
                 required
                 rows={2}
+                placeholder="Veuillez préciser..."
                 value={form.safetyAgreementOther}
                 onChange={(e) => update("safetyAgreementOther", e.target.value)}
               />
