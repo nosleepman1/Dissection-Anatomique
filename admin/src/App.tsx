@@ -104,17 +104,18 @@ function App() {
                 <table>
                   <thead>
                     <tr>
-                      <th>Date</th>
+                      <th>Date envoi</th>
                       <th>Nom</th>
                       <th>Prénom</th>
-                      <th>Naissance</th>
+                      <th>Date de naissance</th>
+                      <th>Lieu de naissance</th>
                       <th>Nationalité</th>
                       <th>Adresse</th>
                       <th>Téléphone</th>
                       <th>Email</th>
                       <th>Niveau</th>
                       <th>Q9</th>
-                      <th>Expérience</th>
+                      <th>Combien / Précision</th>
                       <th>Q10</th>
                       <th>Q11</th>
                       <th>Précision Q11</th>
@@ -127,6 +128,7 @@ function App() {
                         <td>{r.fullName}</td>
                         <td>{r.firstName}</td>
                         <td>{r.birthDate}</td>
+                        <td>{r.birthPlace}</td>
                         <td>{r.nationality}</td>
                         <td>{r.address}</td>
                         <td>{r.phone}</td>

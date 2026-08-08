@@ -6,6 +6,7 @@ export interface SurveyResponseInput {
   fullName: string;
   firstName: string;
   birthDate: string;
+  birthPlace: string;
   nationality: string;
   address: string;
   phone: string;

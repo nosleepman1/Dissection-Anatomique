@@ -77,7 +77,16 @@ function App() {
           </label>
 
           <label className="field">
-            <span>4. Nationalité</span>
+            <span>4. Lieu de naissance</span>
+            <input
+              required
+              value={form.birthPlace}
+              onChange={(e) => update("birthPlace", e.target.value)}
+            />
+          </label>
+
+          <label className="field">
+            <span>5. Nationalité</span>
             <input
               required
               value={form.nationality}
@@ -86,7 +95,7 @@ function App() {
           </label>
 
           <label className="field">
-            <span>5. Adresse (ville et pays)</span>
+            <span>6. Adresse (ville et pays)</span>
             <input
               required
               value={form.address}
@@ -99,7 +108,7 @@ function App() {
           <h2>Section 2 : Contact</h2>
 
           <label className="field">
-            <span>6. Numéro de téléphone (avec indicatif)</span>
+            <span>7. Numéro de téléphone (avec indicatif)</span>
             <input
               required
               placeholder="+221 ..."
@@ -109,7 +118,7 @@ function App() {
           </label>
 
           <label className="field">
-            <span>7. Adresse e-mail</span>
+            <span>8. Adresse e-mail</span>
             <input
               type="email"
               required
@@ -124,7 +133,7 @@ function App() {
 
           <label className="field">
             <span>
-              8. Niveau <em>(ex. « DES ORL », « Spécialiste en Neurochirurgie », « Spécialiste en ORL », autres, etc.)</em>
+              9. Niveau <em>(ex. « DES ORL », « Spécialiste en Neurochirurgie », « Spécialiste en ORL », autres, etc.)</em>
             </span>
             <input
               required
@@ -134,7 +143,7 @@ function App() {
           </label>
 
           <fieldset className="field">
-            <legend>9. Avez-vous déjà suivi un cours de dissection anatomique ?</legend>
+            <legend>10. Avez-vous déjà suivi un cours de dissection anatomique ?</legend>
             <label className="radio">
               <input
                 type="radio"
@@ -159,10 +168,11 @@ function App() {
 
           {form.hasDissectionCourse === "Oui" && (
             <label className="field">
-              <span>Si oui, indiquez brièvement votre expérience (os, région, durée, etc.)</span>
-              <textarea
+              <span>Si oui, combien ? (précisez)</span>
+              <input
                 required
-                rows={3}
+                type="text"
+                placeholder="Indiquez le nombre ou votre expérience..."
                 value={form.dissectionExperience}
                 onChange={(e) => update("dissectionExperience", e.target.value)}
               />
@@ -225,10 +235,11 @@ function App() {
 
           {form.safetyAgreement === "Autre" && (
             <label className="field">
-              <span>Précisez</span>
+              <span>Autre, précisez :</span>
               <textarea
                 required
                 rows={2}
+                placeholder="Veuillez préciser..."
                 value={form.safetyAgreementOther}
                 onChange={(e) => update("safetyAgreementOther", e.target.value)}
               />

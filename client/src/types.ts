@@ -6,6 +6,7 @@ export interface SurveyFormData {
   fullName: string;
   firstName: string;
   birthDate: string;
+  birthPlace: string;
   nationality: string;
   address: string;
   phone: string;
@@ -22,6 +23,7 @@ export const emptyForm: SurveyFormData = {
   fullName: "",
   firstName: "",
   birthDate: "",
+  birthPlace: "",
   nationality: "",
   address: "",
   phone: "",

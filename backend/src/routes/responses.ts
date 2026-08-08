@@ -8,6 +8,7 @@ const REQUIRED_FIELDS: Array<keyof SurveyResponseInput> = [
   "fullName",
   "firstName",
   "birthDate",
+  "birthPlace",
   "nationality",
   "address",
   "phone",

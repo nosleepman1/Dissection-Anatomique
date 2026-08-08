@@ -3,6 +3,7 @@ export interface SurveyResponse {
   fullName: string;
   firstName: string;
   birthDate: string;
+  birthPlace: string;
   nationality: string;
   address: string;
   phone: string;
